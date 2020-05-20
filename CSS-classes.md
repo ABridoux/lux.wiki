@@ -2,8 +2,38 @@ This page describes the default CSS classes **Lux** will inject.
 
 ## Xml
 
+| Css class | Explanation | Example |
+|:-:|:-:|:-:|
+| xml-tag | Any tag identified with its brackets | `<people>` or `</people>`|
+| xml-key | A string between an opening and closing tag | `<tag>key-name</tag>`|
+| xml-header | Tag on the top of a file, most often enclosed by `<? ?>` | `<?xml version="1.0" encoding="UTF-8"?>`|
+| xml-comment | A string between `<!-- -->` | `<!-- Comment -->`|
+
 ## Xml enhanced
+
+| Css class | Explanation | Example |
+|:-:|:-:|:-:|
+| xml-opening-tag | Opening tag between brackets | `<people>`|
+| xml-closing-tag | Opening tag with brackets | `</people>`|
+| xml-punctuation |Xml brackets | `<`, `/`, `>`|
+| xml-key | A string between an opening and closing tag | `<tag>key-name</tag>`|
+| xml-header | Tag on the top of a file, most often between`<? ?>` | `<?xml version="1.0" encoding="UTF-8"?>`|
+| xml-comment | A string between `<!-- -->` | `<!-- Comment -->`|
 
 ## Plist
 
+| Css class | Explanation | Example |
+|:-:|:-:|:-:|
+| plist-tag |  Tag with its brackets | `<key>`, `</dict>`|
+| plist-key-name |  Key name between key tags | `<key>key-name</key>`|
+| plist-key-value | Key value between value tags  | <string>Hello</string>`, `<real>2.5</real>`|
+| plist-header | Tag on the top of a file, between `<? ?>`, `<! >`. | `<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">`, `<plist version="1.0">`|
+| plist-comment | A string between `<!-- -->` | `<!-- Comment -->`|
+
 ## Json
+
+| Css class | Explanation | Example |
+|:-:|:-:|:-:|
+| json-key-name | Key name when working with dictionaries | `key-name: key-value`|
+| json-key-value | Single value inside associated to a key name, or in a dictionary or an array | `key-name: key-value`, `score: [ key-value-1, key-value-2 ]` |
+| json-punctuation | A square or curl bracket, a coma, a double quote or two points. For String values, the double is part of the value so it is not treated as punctuation | `:`, `"`, `{` |
