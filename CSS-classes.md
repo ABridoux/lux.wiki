@@ -26,7 +26,7 @@ This page describes the default CSS classes **Lux** will inject.
 |:-:|:-:|:-:|
 | plist-tag |  Tag with its brackets | `<key>`, `</dict>`|
 | plist-key-name |  Key name between key tags | `<key>key-name</key>`|
-| plist-key-value | Key value between value tags  | <string>Hello</string>`, `<real>2.5</real>`|
+| plist-key-value | Key value between value tags  | `<string>Hello</string>`, `<real>2.5</real>`|
 | plist-header | Tag on the top of a file, between `<? ?>`, `<! >`. | `<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">`, `<plist version="1.0">`|
 | plist-comment | A string between `<!-- -->` | `<!-- Comment -->`|
 
