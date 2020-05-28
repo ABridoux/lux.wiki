@@ -14,7 +14,7 @@ This page describes the default CSS classes **Lux** will inject.
 | Css class | Explanation | Example |
 |:-:|:-:|:-:|
 | xml-opening-tag | Opening tag between brackets | `<people>`|
-| xml-closing-tag | Closing tag with brackets | `</people>`|
+| xml-closing-tag | Closing tag between brackets (without the `/` slash sign | `</people>`|
 | xml-punctuation |Xml brackets or slash | `<`, `/`, `>`|
 | xml-key | A string between an opening and closing tag | `<tag>key-name</tag>`|
 | xml-header | Tag on the top of a file, most often between`<? ?>` | `<?xml version="1.0" encoding="UTF-8"?>`|
