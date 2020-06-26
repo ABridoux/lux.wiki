@@ -14,7 +14,7 @@ let colorisedText = injector.inject(in: text)
 
 The output type will depend on the injector type. The terminal and html injectors will output a string, whereas the app injector will output an `AttributedString`, which is a wrapper around `NSAttributedString`.
 
-Doing so, the injectors will inject default strings or colors in the text. For example, the Xml css classes injector will inject four classes: `xml-tag`, `xml-key`, `xml-header` and `xml-comments` while the Plist css injector will inject 5: `plist-tag`, `plist-key-name` and `plist-key-value`, `plist-header` and `plist-comments`. The same goes for terminal colors.
+Doing so, the injectors will inject default strings or colors in the text. For example, the Xml css classes injector will inject four classes: `xml-tag`, `xml-key`, `xml-header` and `xml-comments` while the Plist css injector will inject 5: `plist-tag`, `plist-key-name` and `plist-key-value`, `plist-header` and `plist-comments`. The same goes for terminal colors or NSColor/UIColor.
 
 It is possible to customise this behavior. This is the first customisation level. An `Injector` has a delegate, which you can use to change the injection (terminal modifier, css class, NSColor/UIColor)) which will be injected, as well as how it is injected.
 
