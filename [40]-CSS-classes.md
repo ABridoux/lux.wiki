@@ -37,3 +37,16 @@ This page describes the default CSS classes **Lux** will inject.
 | json-key-name | Key name when working with dictionaries | `key-name: key-value`|
 | json-key-value | Single value inside associated to a key name, or in a dictionary or an array | `key-name: key-value`, `score: [ key-value-1, key-value-2 ]` |
 | json-punctuation | A square or curl bracket, a coma, a double quote or two points. For String values, the double quote is part of the value so it is not treated as punctuation | `:`, `"`, `{` |
+
+## Zsh
+
+| Css class | Explanation | Example |
+|:-:|:-:|:-:|
+| zsh-program | A program which will execute a command | `echo`, `/bin/bash`|
+| zsh-option-flag | An option or flag specified with one or two hyphen | `-ls`, `--verbose`|
+| zsh-command-option-value | An option value or a program command | filename in `cat filename`. load in `launchctl load`|
+| zsh-punctuation | A punctuation symbol | `{`, `]`, `;`|
+| zsh-variable | A variable while being defined or reused | `variable=$( program command )`, `/bin/bash`|
+| zsh-keyword |A Zsh keyword | `if`, `foreach` |
+| zsh-string | A string with singe or double quotes | `'Hello you!'`, `"Evil bulgroz"`|
+| zsh-comment | A comment starting with `#` | `# This is a comment'`|
