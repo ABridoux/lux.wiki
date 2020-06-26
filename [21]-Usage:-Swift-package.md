@@ -46,9 +46,11 @@ Also, you could go further and choose how to modify the match associated to the 
 ```swift
 class SwiftColorDelegate: SwiftDelegate {
 
-    override func inject<Output: Appendable, Injection: InjectionType>(_ category: SwiftCategory,
-                                                                       in injectorType: InjectorType<Output, Injection>,
-                                                                       _ match: String) -> Output {
+    override func inject<Output: Appendable, Injection: InjectionType>(
+        _ category: SwiftCategory,
+        in injectorType: InjectorType<Output, Injection>,
+        _ match: String) -> Output {
+        
         guard injectorType is Html else { //only change the HTML behavior
             return super.inject(category, in: injectorType, match)
         }
