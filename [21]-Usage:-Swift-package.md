@@ -21,7 +21,7 @@ It is possible to customise this behavior. This is the first customisation level
 You can subclass a delegate class associated to a data format. All delegates have the same optional functions, while the `Category` they hold is different. For example, to change the colors set to the attributed strings in JSON data with an iOS app, you could write:
 
 ```swift
-class JSONDelegateColor: JSONDelegate {
+class JSONColorDelegate: JSONDelegate {
 
     override func color(for category: ZshCategory) -> Color {
         switch category {
@@ -46,7 +46,9 @@ Also, you could go further and choose how to modify the match associated to the 
 ```swift
 class SwiftColorDelegate: SwiftDelegate {
 
-    override func inject<Output: Appendable, Injection: InjectionType>(_ category: SwiftCategory, in injectorType: InjectorType<Output, Injection>, _ match: String) -> Output {
+    override func inject<Output: Appendable, Injection: InjectionType>(_ category: SwiftCategory,
+                                                                       in injectorType: InjectorType<Output, Injection>,
+                                                                       _ match: String) -> Output {
         guard injectorType is Html else { //only change the HTML behavior
             return super.inject(category, in: injectorType, match)
         }
