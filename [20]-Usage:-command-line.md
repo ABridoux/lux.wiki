@@ -24,7 +24,7 @@ You can also use this command to inject span tags in a html code block with the 
 </dict>
 ```
 
-By default, the `inject` command will escape HTML special characters. You can deactivate this behaviour with the `--no-escape-html` flag.
+By default, the `inject` command will escape HTML special characters. You can deactivate this behaviour with the `--no-escape-html` flag if you already have a HTML-encoded input.
 ```html
 &lt;key&gt;properties&lt;/key&gt;
 &lt;dict&gt;
