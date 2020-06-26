@@ -24,8 +24,7 @@ You can also use this command to inject span tags in a html code block with the 
 </dict>
 ```
 
-You can use this [website](https://www.opinionatedgeek.com/codecs/htmlencoder) to get its HTML encoded version:
-
+By default, the `inject` command will escape HTML special characters. You can deactivate this behaviour with the `--no-escape-html` flag.
 ```html
 &lt;key&gt;properties&lt;/key&gt;
 &lt;dict&gt;
