@@ -50,3 +50,20 @@ This page describes the default CSS classes **Lux** will inject.
 | zsh-keyword |A Zsh keyword | `if`, `foreach` |
 | zsh-string | A string with singe or double quotes | `'Hello you!'`, `"Evil bulgroz"`|
 | zsh-comment | A comment starting with `#` | `# This is a comment'`|
+
+## Swift
+
+| Css class | Explanation | Example |
+|:-:|:-:|:-:|
+| swift-keyword | A keyword, | `if`, `let`, `@available` |
+| swift-string | Part of a string literal, | `"This is a string"` |
+| swift-type | A reference to a type | `String`, `CustomType` |
+| swift-call | A call to a function or method | `function()` |
+| swift-number | A number, either integer of floating point | `3`, `4.0` |
+| swift-comment | A comment, either single or multi-line | `// comment` |
+| swift-property | A property being accessed | `object.property` |
+| swift-dotAccess |  A symbol being accessed through dot notation | `.myCase` |
+| swift-preprocessing |  A preprocessing symbol | `#if` |
+| swift-[custom] |  A custom token type, containing an arbitrary string | |
+
+
