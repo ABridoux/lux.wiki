@@ -21,8 +21,8 @@ public enum PlistCategory: Category {
 }
 ```
 
-You will have to specify thee variables to be compliant with the protocol `Category`: `cssClass: String`, `terminalModifier: String` and `color: Color`. `Color` is a typealias to remove the hassle of switching between `NSColor` and `UIColor`.
-Also, you will have to provide the `init(from:)` initialiser but you can fill it with s stub value yet.
+You will have to specify three variables to be compliant with the protocol `Category`: `cssClass: String`, `terminalModifier: String` and `color: Color`. `Color` is a typealias to remove the hassle of switching between `NSColor` and `UIColor`.
+Also, you will have to provide the `init(from:)` initialiser but you can fill it with a stub value yet before specifying the language regular expression.
 
 Now, you will have to find the correct regex to split the code into the right pieces to try to categorise them. This is certainly the hardest part. You will then have to provide it in a `RegexPattern` object:
 
@@ -35,7 +35,7 @@ extension RegexPattern {
 
 If your regular expression contains HTML special characters, please provide two patterns: one for plain text and the other for HTML.
 
-Finally, you will have to implement a specific `BaseInjector` subclass (which is generic). The `BaseInjector` class a default functions which you can override to execute specific manipulations required by the language. For example:
+Finally, you will have to implement a specific `BaseInjector` subclass (which is generic). The `BaseInjector` class a default `inject(in: _:)` function which you can override to execute specific manipulations required by the language. For example:
 
 ```swift
 public final class XMLEnhancedInjector<Output: Appendable, Injection: InjectionType, InjType: InjectorType<Output, Injection>>: BaseInjector<XMLEnhancedCategory, Output, Injection, InjType> {
@@ -87,4 +87,4 @@ Finally (for real this time!), you should declare a `typealias` for the `Injecto
 public typealias XMLEnhancedDelegate = InjectorDelegate<XMLEnhancedCategory>
 ```
 
-Regarding the delegate, the conformance to use theme is explained here.
+Regarding the delegate, the conformance to use color themes is explained here.
