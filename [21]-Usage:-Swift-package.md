@@ -1,4 +1,4 @@
-They are two levels of customisation to use **Lux**. The first allows you to change what will be injected in text: the color for example, or the name of the CSS class. You  do that by subclassing a specific Delegate class and overriding the desired function, like the one to determine the terminal modifier which will be injected. The second level lets you modify the way the injection is made. 
+They are two levels of customisation to use **Lux**. The first allows you to change what will be injected in the text: the color for example, or the name of the CSS class. You  do that by subclassing a specific Delegate class and overriding the desired function, like the one to determine the terminal modifier which will be injected. The second level lets you modify the way the injection is made. 
 
 #### First customisation level
 To use them, instantiate one format injector, specifying the type of the injector (terminal, html, app).
@@ -16,7 +16,7 @@ The output type will depend on the injector type. The terminal and html injector
 
 Doing so, the injectors will inject default strings or colors in the text. For example, the Xml css classes injector will inject four classes: `xml-tag`, `xml-key`, `xml-header` and `xml-comments` while the Plist css injector will inject 5: `plist-tag`, `plist-key-name` and `plist-key-value`, `plist-header` and `plist-comments`. The same goes for terminal colors or NSColor/UIColor.
 
-It is possible to customise this behavior. This is the first customisation level. An `Injector` has a delegate, which you can use to change the injection (terminal modifier, css class, NSColor/UIColor)) which will be injected, as well as how it is injected.
+It is possible to customise this behavior. This is the first customisation level. An `Injector` has a delegate, which you can use to change the injection (terminal modifier, css class, NSColor/UIColor) which will be injected, as well as how it is injected.
 
 You can subclass a delegate class associated to a data format. All delegates have the same optional functions, while the `Category` they hold is different. For example, to change the colors set to the attributed strings in JSON data with an iOS app, you could write:
 
@@ -41,7 +41,7 @@ let colorisedText = injector.inject(in: text)
 
 #### Second  customisation level
 
-Also, you could go further and choose how to modify the match associated to the category with the following  function (optional). It will pass the string to be injected as a parameter, as it does for the default function.
+Also, you could go further and choose how to modify a string match associated to a category with the following  function.
 
 ```swift
 class SwiftColorDelegate: SwiftDelegate {
