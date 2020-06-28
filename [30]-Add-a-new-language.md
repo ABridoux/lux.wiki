@@ -1,9 +1,7 @@
 If you are willing to add a new language, here is the best way to do it.
 
 ## Git
-Before everything, make sure **no [issue](https://github.com/ABridoux/lux/issues) is already open to support this language** with someone assigned to it. Otherwise this means that someone is already working the language support and it is better to contact this person to work together.
-
-First, you will have to [open a issue](https://github.com/ABridoux/lux/issues) with the *enhancement* label and the title "[Language] support" (e.g. "Go support"). Then clone the repository in order to implement the injector, and create a new branch named *feature/[issue-number-[language]-support* like *feature/22-zsh-support*. Once it is implemented, you can [open a pull request](https://github.com/ABridoux/lux/pulls) and tag a code contributor to review it.
+You will have to [open a issue](https://github.com/ABridoux/lux/issues) with the *enhancement* label and the title "[Language] support" (e.g. "Go support"). Then clone the repository in order to implement the injector, and create a new branch named *feature/[issue-number-[language]-support* like *feature/22-zsh-support*. Once it is implemented, you can [open a pull request](https://github.com/ABridoux/lux/pulls) and tag a code contributor to review it.
 
 ## Implementation
 
