@@ -94,4 +94,4 @@ Finally (for real this time!), you should declare a `typealias` for the `Injecto
 public typealias XMLEnhancedDelegate = InjectorDelegate<XMLEnhancedCategory>
 ```
 
-Regarding the delegate, the conformance to use color themes is explained here.
+Regarding the delegate, the conformance to use color themes is explained in an upcoming wiki page.
