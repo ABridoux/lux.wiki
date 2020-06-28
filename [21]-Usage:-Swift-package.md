@@ -1,4 +1,4 @@
-They are two levels of customisation to use **Lux**. The first allows you to change what will be injected in the text: the color for example, or the name of the CSS class. You  do that by subclassing a specific Delegate class and overriding the desired function, like the one to determine the terminal modifier which will be injected. The second level lets you modify the way the injection is made. 
+They are two levels of customisation to use **Lux**. The first allows you to change what will be injected in the text: the color for example, or the name of the CSS class. You  do that by subclassing a specific Delegate class and overriding the desired function, like the one to determine the terminal modifier which will be injected. Then you provide an instance of this delegate when instantiating the injector. The second level lets you modify the way the injection is made. 
 
 #### First customisation level
 To use them, instantiate one format injector, specifying the type of the injector (terminal, html, app).
