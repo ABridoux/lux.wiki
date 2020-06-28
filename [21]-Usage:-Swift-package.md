@@ -87,7 +87,7 @@ let injector = SwiftInjector(type: .app, delegate: SwiftColorDelegate())
 textView.attributedText = injector.inject(in: text).nsAttributedString
 ```
 
-<br />
+
 
 ## File injection
 
