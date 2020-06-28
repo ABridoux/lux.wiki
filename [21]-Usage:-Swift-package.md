@@ -63,3 +63,21 @@ class SwiftColorDelegate: SwiftDelegate {
 let injector = SwiftInjector(type: .app, delegate: SwiftColorDelegate())
 textView.attributedText = injector.inject(in: text).nsAttributedString
 ```
+
+## File injection
+
+You can also use the `FileInjectionService` to inject colors in a HTML file `<pre><code>` blocks, passing a list of injectors as a parameter:
+
+```swift
+let injectedHTML = try FileInjectionService.inject(in: input, using: [SwiftInjector(type: .html), ZshInjector(type: .html])
+```
+
+The function will search for any `<pre><code>` tag with a class corresponding to one of the languages, then use the appropriate injector to inject colors in the code block. The classes to use for a language name are `[language]`, `lang-[language]` and `language-[language]`. For example:
+
+```html
+<pre><code class="zsh">
+echo "Test"
+</code></pre>
+```
+
+You can add a specific name to be recognised to the injector `languageIdentifiers` attribute.
