@@ -1,5 +1,12 @@
 If you are willing to add a new language, here is the best way to do it.
 
+## Git
+Before everything, make sure **no issue is open to support this language** with someone assigned to it. Otherwise this means that someone is already working the language support and it is better to contact this person to work together.
+
+First, you will have to [open a issue](https://github.com/ABridoux/lux/issues) with the *enhancement* label and the title "[Language] support" (e.g. "Go support"). Then clone the repository in order to implement the injector, and create a new branch named *feature/[issue-number-[language]-support* like *feature/22-zsh-support*. Once it is implemented, you can [open a pull request](https://github.com/ABridoux/lux/pulls) and tag a code contributor to review it.
+
+## Implementation
+
 First, create the `Category` enum which will hold all the possible categories of the language. Example:
 
 ```swift
@@ -24,7 +31,7 @@ public enum PlistCategory: Category {
 You will have to specify three variables to be compliant with the protocol `Category`: `cssClass: String`, `terminalModifier: String` and `color: Color`. `Color` is a typealias to remove the hassle of switching between `NSColor` and `UIColor`.
 Also, you will have to provide the `init(from:)` initialiser but you can fill it with a stub value yet before specifying the language regular expression.
 
-Now, you will have to find the correct regex to split the code into the right pieces to try to categorise them. This is certainly the hardest part. You will then have to provide it in a `RegexPattern` object:
+Now, you will have to find the correct regular expression to split the code into the right pieces to try to categorise them. This is certainly the hardest part. You will then have to provide it in a `RegexPattern` object:
 
 ```swift
 extension RegexPattern {
@@ -33,7 +40,7 @@ extension RegexPattern {
 }
 ```
 
-If your regular expression contains HTML special characters, please provide two patterns: one for plain text and the other for HTML.
+If your regular expression contains HTML special characters ("&", "<", ">"), please provide two patterns: one for plain text and the other for HTML.
 
 Finally, you will have to implement a specific `BaseInjector` subclass (which is generic). The `BaseInjector` class a default `inject(in: _:)` function which you can override to execute specific manipulations required by the language. For example:
 
@@ -47,7 +54,7 @@ public final class XMLEnhancedInjector<Output: Appendable, Injection: InjectionT
 
     // MARK: - Initialisation
 
-    override public init(type: InjType, delegate: Delegate = XMLEnhancedDelegate(), languageName: String = "json") {
+    override public init(type: InjType, delegate: Delegate = XMLEnhancedDelegate(), languageName: String = "xml") {
         super.init(type: type, delegate: delegate, languageName: languageName)
     }
 
