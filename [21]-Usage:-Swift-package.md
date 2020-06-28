@@ -39,6 +39,29 @@ let injector = ZshInjector(type: .app, delegate: JSONDelegateColor())
 let colorisedText = injector.inject(in: text)
 ```
 
+#### Automatic dark and light modes colors
+From macOS 10.15 and iOS 13, you can use a closure to instantiate a `NSColor` or `UIColor`. This is useful if you want to provide automatic light and dark mode for your code. Here we use the default color theme for light mode and Dracula for the light mode:
+
+```swift
+class ZSHColorDelgate: ZshDelegate {
+    override func color(for category: ZshCategory) -> Color {
+        UIColor(dynamicProvider: { (trait) -> UIColor in
+            if trait.userInterfaceStyle == .dark {
+                return ZshDelegate.dracula.color(for: category)
+            } else {
+                return super.color(for: category)
+            }
+        })
+    }
+}
+```
+
+You can find the appropriate background color of a theme in the `Color` extension static theme variable:
+
+```swift
+view.backgroundColor = Color.dracula.background
+```
+
 #### Second  customisation level
 
 Also, you could go further and choose how to modify a string match associated to a category with the following  function.
