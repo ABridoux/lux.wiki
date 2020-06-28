@@ -40,7 +40,7 @@ let colorisedText = injector.inject(in: text)
 ```
 
 #### Automatic dark and light modes colors
-From macOS 10.15 and iOS 13, you can use a closure to instantiate a `NSColor` or `UIColor`. This is useful if you want to provide automatic light and dark mode for your code. Here we use the default color theme for light mode and Dracula for the light mode:
+From macOS 10.15 and iOS 13, you can use a closure to instantiate a `NSColor` ([link](https://developer.apple.com/documentation/appkit/nscolor/3294481-init)) or `UIColor` ([link](https://developer.apple.com/documentation/uikit/uicolor/3238041-init)) depending on the current light/dark mode. This is useful if you want to provide automatic light and dark mode for your code. Here we use the default color theme for light mode and Dracula for the light mode:
 
 ```swift
 class ZSHColorDelgate: ZshDelegate {
