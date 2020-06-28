@@ -1,7 +1,5 @@
-They are two levels of customisation to use **Lux**. The first allows you to change what will be injected in the text: the color for example, or the name of the CSS class. You  do that by subclassing a specific Delegate class and overriding the desired function, like the one to determine the terminal modifier which will be injected. Then you provide an instance of this delegate when instantiating the injector. The second level lets you modify the way the injection is made. 
-
-#### First customisation level
-To use them, instantiate one format injector, specifying the type of the injector (terminal, html, app).
+## Usage
+To use an injector, instantiate it by specifying the type of the injector (terminal, html, app).
 
 ```swift
 let injector = PlistInjector(type: .terminal)
@@ -15,6 +13,12 @@ let colorisedText = injector.inject(in: text)
 The output type will depend on the injector type. The terminal and html injectors will output a string, whereas the app injector will output an `AttributedString`, which is a wrapper around `NSAttributedString`.
 
 Doing so, the injectors will inject default strings or colors in the text. For example, the Xml css classes injector will inject four classes: `xml-tag`, `xml-key`, `xml-header` and `xml-comments` while the Plist css injector will inject 5: `plist-tag`, `plist-key-name` and `plist-key-value`, `plist-header` and `plist-comments`. The same goes for terminal colors or NSColor/UIColor.
+
+## Customisation
+They are two levels of customisation to use **Lux**. The first allows you to change what will be injected in the text: the color for example, or the name of the CSS class. You  do that by subclassing a specific Delegate class and overriding the desired function, like the one to determine the terminal modifier which will be injected. Then you provide an instance of this delegate when instantiating the injector. The second level lets you modify the way the injection is made. 
+
+### First customisation level
+
 
 It is possible to customise this behavior. This is the first customisation level. An `Injector` has a delegate, which you can use to change the injection (terminal modifier, css class, NSColor/UIColor) which will be injected, as well as how it is injected.
 
@@ -62,7 +66,7 @@ You can find the appropriate background color of a theme in the `Color` extensio
 view.backgroundColor = Color.dracula.background
 ```
 
-#### Second  customisation level
+### Second  customisation level
 
 Also, you could go further and choose how to modify a string match associated to a category with the following  function.
 
