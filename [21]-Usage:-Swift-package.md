@@ -89,6 +89,7 @@ textView.attributedText = injector.inject(in: text).nsAttributedString
 
 
 
+
 ## File injection
 
 You can also use the `FileInjectionService` to inject colors in a HTML file `<pre><code>` blocks, passing a list of injectors as a parameter:
