@@ -95,4 +95,4 @@ public typealias XMLEnhancedDelegate = InjectorDelegate<XMLEnhancedCategory>
 Regarding the delegate, the conformance to use color themes is explained in an upcoming wiki page.
 
 ## Testing
-When implementing a new language Injector, it is more than recommended for your pull request to be validated to have several integration test for your Injector. For data languages, the number of test can be lesser. You will have to provide input files and their expected output in HTML and terminal. You can take a look at how this is done the Zsh tests.
+When implementing a new language Injector, it is more than recommended for your pull request to be validated to have several integration tests for your Injector. For data languages, the number of test can be lesser. You will have to provide input files and their expected output in HTML and terminal. You can take a look at how this is done the Zsh tests.
