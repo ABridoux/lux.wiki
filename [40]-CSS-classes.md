@@ -49,14 +49,14 @@ This page describes the default CSS classes **Lux** will inject.
 | zsh-variable | A variable while being defined or reused | `variable=$( program command )`, `/bin/bash`|
 | zsh-keyword |A Zsh keyword | `if`, `foreach` |
 | zsh-string | A string with singe or double quotes | `'Hello you!'`, `"Evil bulgroz"`|
-| zsh-comment | A comment starting with `#` | `# This is a comment'`|
+| zsh-comment | A comment starting with `#` | `# This is a comment`|
 
 ## Swift
 
 | Css class | Explanation | Example |
 |:-:|:-:|:-:|
-| swift-keyword | A keyword, | `if`, `let`, `@available` |
-| swift-string | Part of a string literal, | `"This is a string"` |
+| swift-keyword | A keyword | `if`, `let`, `@available` |
+| swift-string | Part of a string literal | `"This is a string"` |
 | swift-type | A reference to a type | `String`, `CustomType` |
 | swift-call | A call to a function or method | `function()` |
 | swift-number | A number, either integer of floating point | `3`, `4.0` |
