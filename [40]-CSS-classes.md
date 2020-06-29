@@ -46,7 +46,7 @@ This page describes the default CSS classes **Lux** will inject.
 | zsh-option-flag | An option or flag specified with one or two hyphen | `-ls`, `--verbose`|
 | zsh-command-option-value | An option value or a program command | filename in `cat filename`. load in `launchctl load`|
 | zsh-punctuation | A punctuation symbol | `{`, `]`, `;`|
-| zsh-variable | A variable while being defined or reused | `variable=$( program command )`, `/bin/bash`|
+| zsh-variable | A variable while being defined or reused | `variable=$( program command )`, `echo "$variable"`|
 | zsh-keyword |A Zsh keyword | `if`, `foreach` |
 | zsh-string | A string with singe or double quotes | `'Hello you!'`, `"Evil bulgroz"`|
 | zsh-comment | A comment starting with `#` | `# This is a comment`|
