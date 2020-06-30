@@ -43,6 +43,22 @@ let injector = ZshInjector(type: .app, delegate: JSONDelegateColor())
 let colorisedText = injector.inject(in: text)
 ```
 
+#### Use a theme
+You can use a theme for the delegate when instantiating the Injector, by specifying it:
+
+```swift
+let injector = SwiftInjector(type: .terminal, delegate: .dracula)
+```
+
+Or by using the `theme(:)` static function with a value in the `ColorTheme` enum. This enum is there to provide a unified way to choose a theme among the available ones and for any injector:
+
+```swift
+let injector = ZshInjector(type: .terminal, delegate: .theme(.dracula))
+//or
+let theme = ColorTheme.dracula
+let injector = ZshInjector(type: .terminal, delegate: .theme(theme))
+```
+
 #### Automatic dark and light modes colors
 From macOS 10.15 and iOS 13, you can use a closure to instantiate a `NSColor` ([link](https://developer.apple.com/documentation/appkit/nscolor/3294481-init)) or `UIColor` ([link](https://developer.apple.com/documentation/uikit/uicolor/3238041-init)) depending on the current light/dark mode. This is useful if you want to provide automatic light and dark mode for your code. Here we use the default color theme for light mode and Dracula for the light mode:
 
