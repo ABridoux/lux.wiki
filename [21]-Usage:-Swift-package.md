@@ -39,7 +39,7 @@ class JSONColorDelegate: JSONDelegate {
     }
 }
 
-let injector = ZshInjector(type: .app, delegate: JSONDelegateColor())
+let injector = JSONInjector(type: .app, delegate: JSONDelegateColor())
 let colorisedText = injector.inject(in: text)
 ```
 
@@ -50,7 +50,7 @@ extension JSONDelegate {
     static var customTheme: JSONDelegate { JSONColorDelegate() }
 }
 
-let injector = ZshInjector(type: .app, delegate: .customTheme)
+let injector = JSONInjector(type: .app, delegate: .customTheme)
 ```
 
 #### Use a theme
@@ -86,10 +86,11 @@ class ZSHColorDelgate: ZshDelegate {
 }
 ```
 
-You can find the appropriate background color of a theme in the `Color` extension static theme variable:
+You can find the appropriate background color of a theme through the Injector after having instantiated it:
 
 ```swift
-view.backgroundColor = Color.dracula.background
+let injector = ZshInjector(type: .app, delegate: .dracula)
+view.backgroundColor = injector.backgroundColor
 ```
 
 ### Second  customisation level
