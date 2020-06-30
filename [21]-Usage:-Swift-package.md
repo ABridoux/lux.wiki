@@ -69,6 +69,14 @@ let theme = ColorTheme.dracula
 let injector = ZshInjector(type: .terminal, delegate: .theme(theme))
 ```
 
+
+You can find the appropriate background color of a theme through the Injector after having instantiated it:
+
+```swift
+let injector = ZshInjector(type: .app, delegate: .dracula)
+view.backgroundColor = injector.backgroundColor
+```
+
 #### Automatic dark and light modes colors
 Lux default themes are all crafted for the light mode. Thus, other themes can be used for the dark mode.
 From macOS 10.15 and iOS 13, you can use a closure to instantiate a `NSColor` ([link](https://developer.apple.com/documentation/appkit/nscolor/3294481-init)) or `UIColor` ([link](https://developer.apple.com/documentation/uikit/uicolor/3238041-init)) depending on the current light/dark mode. This is useful if you want to provide automatic light and dark mode for your code. Here we use the default color theme for light mode and Dracula for the dark mode:
@@ -85,13 +93,6 @@ class ZSHColorDelgate: ZshDelegate {
         })
     }
 }
-```
-
-You can find the appropriate background color of a theme through the Injector after having instantiated it:
-
-```swift
-let injector = ZshInjector(type: .app, delegate: .dracula)
-view.backgroundColor = injector.backgroundColor
 ```
 
 ### Second  customisation level
