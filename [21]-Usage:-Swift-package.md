@@ -15,7 +15,7 @@ The output type will depend on the injector type. The terminal and html injector
 Doing so, the injectors will inject default strings or colors in the text. For example, the Xml css classes injector will inject four classes: `xml-tag`, `xml-key`, `xml-header` and `xml-comments` while the Plist css injector will inject 5: `plist-tag`, `plist-key-name` and `plist-key-value`, `plist-header` and `plist-comments`. The same goes for terminal colors or NSColor/UIColor.
 
 ## Customisation
-They are two levels of customisation to use **Lux**. The first allows you to change what will be injected in the text: the color for example, or the name of the CSS class. You  do that by subclassing a specific Delegate class and overriding the desired function, like the one to determine the terminal modifier which will be injected. Then you provide an instance of this delegate when instantiating the injector. The second level lets you modify the way the injection is made. 
+There are two levels of customisation to use **Lux**. The first allows you to change what will be injected in the text: the color for example, or the name of the CSS class. You  do that by subclassing a specific Delegate class and overriding the desired function, like the one to determine the terminal modifier which will be injected. Then you provide an instance of this delegate when instantiating the injector. The second level lets you modify the way the injection is made. 
 
 ### First customisation level
 
