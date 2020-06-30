@@ -3,7 +3,7 @@ You will find in the *Injection* folder the classes, structures and protocols us
 
 Each Injector is a subclass of the `BaseInjector` class (which should be abstract if it was possible). This class has several generic types:
 
-- `Cat: Category`. The protocol `Category` has to be implemented by `enum`s most and holds the categories of the match for a specific language.
+- `Cat: Category`. The protocol `Category` has to be implemented by `enum`s most often and holds the categories of the match for a specific language.
 - `Output: Appendable`. Can be a `String` or a `AttributedString` (which is a wrapper around `NSMutableAttributedString`). The `Appendable` protocol guarantees that the output has an `append()` function and other synthetic sugar around it. This is useful when building the output after having sliced a match into several categories
 - `Injection: InjectionType`. This is the type of injection that will be made by the Injector. It can be a `Color` (type alias of `NSColor`/
 `UIColor`), a `CSSClass` (type alias of `String`), or a `TerminalModifier` (used to inject colors and other text modifications in the terminal).
