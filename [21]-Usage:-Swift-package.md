@@ -49,6 +49,7 @@ You can also add a static variable to use your delegate in a nicer way:
 extension JSONDelegate {
     static var customTheme: JSONDelegate { JSONColorDelegate() }
 }
+
 let injector = ZshInjector(type: .app, delegate: .customTheme)
 ```
 
