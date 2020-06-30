@@ -1,6 +1,3 @@
-## Report a bug
-Lux  aims to be community project, and anyone is welcome to contribute. As it is still a young project, some bugs may appear, or some text not colorised correctly. If you encounter such problem, please [open a issue](https://github.com/ABridoux/lux/issues) to describe it and try to add a use case to reproduce the bug. Hopefully, it should be resolved in the following release.
-
 ## Architecture insights
 ### Definitions (*Injection folder*)
 You will find in the *Injection* folder the classes,structures and protocols used in the injectors implementations. The `InjectionService` is the core of it. It parses a string and split it into matches with the provided regular expression. Then it constructs the new string with the injections. Those injections are specified in a closure.This is where the Injector arrives. Its purpose is to categorise a match and to inject the relevant injection (color, span tag, terminal modifier) in the match. It call the `InjectionService` `inject()` function and make the injection within the dedicated closure.
