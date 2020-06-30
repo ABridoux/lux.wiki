@@ -43,6 +43,15 @@ let injector = ZshInjector(type: .app, delegate: JSONDelegateColor())
 let colorisedText = injector.inject(in: text)
 ```
 
+You can also add a static variable to use your delegate more in a nicer way:
+
+```swift
+extension JSONDelegate {
+    static var customTheme: JSONDelegate { JSONColorDelegate() }
+}
+let injector = ZshInjector(type: .app, delegate: .customTheme)
+```
+
 #### Use a theme
 You can use a theme for the delegate when instantiating the Injector, by specifying it:
 
