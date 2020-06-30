@@ -17,13 +17,13 @@ Finally, the `InjectorDelegate` will be useful to an Injector to know what injec
 
 
 ### Implementation (*InjectorImplementation* folder)
-This folder holds all the implementations of Injectors for a specific language. Each folders is dedicated to a language, or one its different version (like enhanced XML). It will contains 3 files at least: the `BaseInjector` subclass, the `Category` enum and the `InjectorDelegate` subclass to go along the `BaseInjector` subclass.
+This folder holds all the implementations of Injectors for a specific language. Each folder is dedicated to a language, or one of its different version (like enhanced XML). It will contain 3 files at least: the `BaseInjector` subclass, the `Category` enum and the `InjectorDelegate` subclass to go along the `BaseInjector` subclass.
 To know more about implementing an Injector, you can read [this page](https://github.com/ABridoux/lux/wiki/%5B30%5D-Add-a-new-language).
 
 ## Models
-This folder contains the structures, classes or protocols used in many places in the overall project.
+This folder contains the structures, classes or protocols used in the overall project.
 
 ### InjectorType
-This type is a phantom type ([HWS](https://www.hackingwithswift.com/plus/advanced-swift/how-to-use-phantom-types-in-swift), [Swift by Sundell](https://www.swiftbysundell.com/articles/phantom-types-in-swift/)) and exists to choose a type when initialising an Injector, without specifying all its generic types. Also, the (abstract) class offers a function to inject an injection in a single match (meaning the match corresponds to one category only). Each subclass overrides this function to make the correct injection, like injecting span tags for the HTML injector. Also, each subclass will define the generic types it will use, which fix them for the Injector when its type is set. For example, the Terminal type uses an `String` `Output` and a `TerminalModifier` `InjectionType`.
+This type is a phantom type ([HWS](https://www.hackingwithswift.com/plus/advanced-swift/how-to-use-phantom-types-in-swift), [Swift by Sundell](https://www.swiftbysundell.com/articles/phantom-types-in-swift/)) and exists to choose a type when initialising an Injector, without specifying all its generic types. Also, the (abstract) class offers a function to inject an injection in a single match (meaning the match corresponds to one category only and cannot be sliced). Each subclass overrides this function to make the correct injection, like injecting span tags for the HTML injector. Also, each subclass will define the generic types it will use, which set them for the Injector when its type is specified. For example, the Terminal type uses an `String` `Output` and a `TerminalModifier` `InjectionType`.
 
 <u>Note</u>: it took me some time to come up with those generic types and abstract concepts, so do not worry if it does not come at a first glance. Feel free to reach out to me if you have questions regarding this implementation.
