@@ -1,1 +1,1 @@
-Welcome to the Lux wiki!
+## Welcome to the Lux wiki!
