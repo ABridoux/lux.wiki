@@ -40,7 +40,7 @@ extension RegexPattern {
 
 If your regular expression contains HTML special characters ("&", "<", ">"), please provide two patterns: one for plain text and the other for HTML.
 
-Finally, you will have to implement a specific `BaseInjector` subclass (which is generic). The `BaseInjector` class a default `inject(in: _:)` function which you can override to execute specific manipulations required by the language. For example:
+Finally, you will have to implement a specific `BaseInjector` subclass (which is generic). The `BaseInjector` class has default `inject(in: _:)` function which you can override to execute specific manipulations required by the language. For example:
 
 ```swift
 public final class XMLEnhancedInjector<Output: Appendable, Injection: InjectionType, InjType: InjectorType<Output, Injection>>: BaseInjector<XMLEnhancedCategory, Output, Injection, InjType> {
