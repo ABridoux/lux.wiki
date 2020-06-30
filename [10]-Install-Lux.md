@@ -33,18 +33,3 @@ rm lux
 - To find all lux versions, please browse the [releases](https://github.com/ABridoux/lux/releases) page.
 - When deploying a package (with a MDM for example), it might be useful to add the version to the name. To get lux latest version: simply run `lux version` to get your **installed lux version**.
 Also, if you are using [scout](https://github.com/ABridoux/scout), you can run ` curl --silent "https://api.github.com/repos/ABridoux/lux/releases/latest" | scout tag_name` to get the latest version **available on the Github repository**.
-
-
-## Swift package
-
-Start by importing the package in your file *Packages.swift*.
-```swift
-let package = Package (
-    ...
-    dependencies: [
-        .package(url: "https://github.com/ABridoux/lux", from: "0.1.0")
-    ],
-    ...
-)
-```
-You can then `import Lux` in a file.
