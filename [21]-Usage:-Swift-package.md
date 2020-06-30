@@ -19,10 +19,7 @@ There are two levels of customisation to use **Lux**. The first allows you to ch
 
 ### First customisation level
 
-
-It is possible to customise this behavior. This is the first customisation level. An `Injector` has a delegate, which you can use to change the injection (terminal modifier, css class, NSColor/UIColor) which will be injected, as well as how it is injected.
-
-You can subclass a delegate class associated to a data format. All delegates have the same optional functions, while the `Category` they hold is different. For example, to change the colors set to the attributed strings in JSON data with an iOS app, you could write:
+You can subclass a delegate class associated to a language. All delegates have the same optional functions, while the `Category` they hold is different. For example, to change the colors set to the attributed strings in JSON data with an iOS app, you could write:
 
 ```swift
 class JSONColorDelegate: JSONDelegate {
