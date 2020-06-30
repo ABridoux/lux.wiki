@@ -1,4 +1,3 @@
-## Architecture insights
 ### Definitions (*Injection folder*)
 You will find in the *Injection* folder the classes,structures and protocols used in the injectors implementations. The `InjectionService` is the core of it. It parses a string and split it into matches with the provided regular expression. Then it constructs the new string with the injections. Those injections are specified in a closure.This is where the Injector arrives. Its purpose is to categorise a match and to inject the relevant injection (color, span tag, terminal modifier) in the match. It call the `InjectionService` `inject()` function and make the injection within the dedicated closure.
 
