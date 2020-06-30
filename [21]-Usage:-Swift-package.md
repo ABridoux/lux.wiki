@@ -60,7 +60,7 @@ You can use a theme for the delegate when instantiating the Injector, by specify
 let injector = SwiftInjector(type: .terminal, delegate: .dracula)
 ```
 
-Or by using the `theme(:)` static function with a value in the `ColorTheme` enum. This enum is there to provide a unified way to choose a theme among the available ones and for any injector:
+Or by using the `theme(:)` static function with a value in the `ColorTheme` enum. This enum exists to provide a unified way to choose a theme among the available ones and for any injector:
 
 ```swift
 let injector = ZshInjector(type: .terminal, delegate: .theme(.dracula))
