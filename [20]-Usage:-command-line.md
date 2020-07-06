@@ -55,7 +55,9 @@ You can then paste it anywhere you want. The list of the default CSS classes can
 
 ### Themes
 When outputting, you can use a specific theme to match your terminal, with the`--theme` option. Current offered themes:
-- Dracula
+- dracula
+- xcode-light
+- xcode-dark
 
 ## `css` command
 
