@@ -59,6 +59,12 @@ When outputting, you can use a specific theme to match your terminal, with the`-
 - xcode-light
 - xcode-dark
 
+Example
+
+```bash
+lux -i script.sh -f zsh --theme dracula
+```
+
 ## `css` command
 
 This command will take a HTML file as input, parse it to find the `<pre><code class="[FORMAT]">` blocks, and inject the span tags for you to use it in CSS. Let's say that you have an article.html with Plist and Json code blocks in it. To inject the span tags, you would run:
