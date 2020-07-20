@@ -92,6 +92,8 @@ Finally (for real this time!), you should declare a `typealias` for the `Injecto
 public typealias XMLEnhancedDelegate = InjectorDelegate<XMLEnhancedCategory>
 ```
 
+Lastly, you can override the function `inject(inEscapedHTMLEntities:)` if you need it. This is the function called by the `BaseInjector` after it has escaped the HTML entities in the text, if specified with the call to `escapeHTML()`. This option is only available when working with HTML injectors.
+
 Regarding the delegate, the conformance to use color themes is explained in an upcoming wiki page.
 
 ## Testing
